@@ -425,6 +425,12 @@
       "delivered": 5,
       "parent_ts": "1797579995.393809",
       "total": 5
+    },
+    "2026-12-22": {
+      "channel": "D07SF8MGR6D",
+      "delivered": 4,
+      "parent_ts": "1797928044.072309",
+      "total": 4
     }
   }
 }
