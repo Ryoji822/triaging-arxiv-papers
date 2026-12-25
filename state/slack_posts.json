@@ -443,6 +443,12 @@
       "delivered": 4,
       "parent_ts": "1798100381.005989",
       "total": 4
+    },
+    "2026-12-25": {
+      "channel": "D07SF8MGR6D",
+      "delivered": 5,
+      "parent_ts": "1798187781.112649",
+      "total": 5
     }
   }
 }
